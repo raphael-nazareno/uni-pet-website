@@ -1,0 +1,7 @@
+# Local configuration with real credentials — never commit
+includes/config.inc
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.log
